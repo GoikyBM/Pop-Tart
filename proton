@@ -1516,6 +1516,7 @@ class Session:
     def __init__(self):
         self.log_file = None
         self.env = dict(os.environ)
+        self.env.setdefault("MESA_LOADER_DRIVER_OVERRIDE", "zink")
         self.dlloverrides = {
                 "steam.exe": "b", #always use our special built-in steam.exe
                 "dotnetfx35.exe": "b", #replace the broken installer, as does Windows
@@ -2218,6 +2219,5 @@ if __name__ == "__main__":
         sys.exit(1)
 
     sys.exit(rc)
-
 #pylint --disable=C0301,C0326,C0330,C0111,C0103,R0902,C1801,R0914,R0912,R0915
 # vim: set syntax=python:
