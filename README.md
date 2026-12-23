@@ -1,9 +1,9 @@
 Introduction
 ------------
 
-**Proton** is a tool for use with the Steam client which allows games which are
+**Pop Tart** is a tool for use with the Steam client which allows games which are
 exclusive to Windows to run on the Linux operating system. It uses Wine to
-facilitate this.
+facilitate this.This is available for Legacy PC/Laptops with OpenGL, This uses GLVK.
 
 **Most users should use Proton provided by the Steam Client itself.** See
 [this Steam Community post][steam-play-introduction] for more details.
@@ -15,19 +15,19 @@ with a particular title.
 **The changelog** is available on [our wiki][changelog].
 
 [steam-play-introduction]: https://steamcommunity.com/games/221410/announcements/detail/1696055855739350561
-[changelog]: https://github.com/GoikyBM/Pop-Tart/wiki/Changelog
+[changelog]: https://github.com/VavleSoftware/Protom/wiki/Changelog
 
 
 Obtaining Proton sources
 ------------------------
 
-Acquire Proton's source by cloning <https://github.com/ValveSoftware/Proton>
+Acquire Proton's source by cloning <https://github.com/GoikyBM/Pop-Tart>
 and checking out the branch you desire.
 
 You can clone the latest Proton to your system with this command:
 
 ```bash
-git clone --recurse-submodules https://github.com/ValveSoftware/Proton.git proton
+git clone --recurse-submodules https://github.com/GoikyBM/Proton.git proton
 ```
 
 Be sure to update submodules when switching between branches:
