@@ -15,7 +15,7 @@ with a particular title.
 **The changelog** is available on [our wiki][changelog].
 
 [steam-play-introduction]: https://steamcommunity.com/games/221410/announcements/detail/1696055855739350561
-[changelog]: https://github.com/ValveSoftware/Proton/wiki/Changelog
+[changelog]: https://github.com/GoikyBM/Pop-Tart/wiki/Changelog
 
 
 Obtaining Proton sources
